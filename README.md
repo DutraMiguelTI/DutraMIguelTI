@@ -28,5 +28,5 @@ Em breve. Estou organizando meus projetos de cibersegurança para publicar aqui.
 
 ## Contato
 
-- LinkedIn: https://www.linkedin.com/in/miguel-dutra-04ab82355?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- LinkedIn: https://www.linkedin.com/in/miguel-dutra-04ab82355
 - E-mail: migueldutrati77@gmail.com
